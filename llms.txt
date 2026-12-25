@@ -9,3 +9,31 @@ Cada página tiene su versión en Markdown (el mismo nombre con .md). El curso e
 ## Tabla de contenido
 
 - [Tabla de contenido](https://aaramirez.github.io/mate-ecuaciones-en-derivadas-parciales/temario.md)
+
+## Parte 1 · Las ecuaciones y su origen
+
+- [01. Qué es una EDP](https://aaramirez.github.io/mate-ecuaciones-en-derivadas-parciales/01-que-es-una-edp.md)
+- [02. Calor y Laplace](https://aaramirez.github.io/mate-ecuaciones-en-derivadas-parciales/02-calor-y-laplace.md)
+
+## Parte 2 · Fourier y la separación de variables
+
+- [03. Separación de variables](https://aaramirez.github.io/mate-ecuaciones-en-derivadas-parciales/03-separacion-de-variables.md)
+- [04. Series de Fourier](https://aaramirez.github.io/mate-ecuaciones-en-derivadas-parciales/04-series-de-fourier.md)
+- [05. Laplace en el plano](https://aaramirez.github.io/mate-ecuaciones-en-derivadas-parciales/05-laplace-en-el-plano.md)
+
+## Parte 3 · Ondas
+
+- [06. La cuerda vibrante](https://aaramirez.github.io/mate-ecuaciones-en-derivadas-parciales/06-cuerda-vibrante.md)
+- [07. D'Alembert y características](https://aaramirez.github.io/mate-ecuaciones-en-derivadas-parciales/07-dalembert-y-caracteristicas.md)
+
+## Parte 4 · Más dimensiones y autofunciones
+
+- [08. Funciones armónicas](https://aaramirez.github.io/mate-ecuaciones-en-derivadas-parciales/08-funciones-armonicas.md)
+- [09. Tres o más variables](https://aaramirez.github.io/mate-ecuaciones-en-derivadas-parciales/09-tres-o-mas-variables.md)
+- [10. Sturm-Liouville](https://aaramirez.github.io/mate-ecuaciones-en-derivadas-parciales/10-sturm-liouville.md)
+
+## Parte 5 · Fuentes, Green y transformadas
+
+- [11. Problemas no homogéneos](https://aaramirez.github.io/mate-ecuaciones-en-derivadas-parciales/11-problemas-no-homogeneos.md)
+- [12. Función de Green](https://aaramirez.github.io/mate-ecuaciones-en-derivadas-parciales/12-funcion-de-green.md)
+- [13. Transformadas integrales](https://aaramirez.github.io/mate-ecuaciones-en-derivadas-parciales/13-transformadas-integrales.md)

@@ -39,7 +39,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <section>
   <h2>Cómo usar este curso</h2>
   <div class="prose">
-    <p><b>Estado.</b> El curso está en preparación. La <a href="temario.html">tabla de contenido</a> ya tiene los 13 capítulos con sus secciones y sus laboratorios, y está en revisión.</p>
+    <p><b>Estado.</b> Curso completo: los 13 capítulos tienen sus laboratorios, diagramas y prácticas. Empieza por la <a href="temario.html">tabla de contenido</a> o por el primer capítulo.</p>
     <p><b>Para quién es.</b> Para quien ya hizo Ecuaciones diferenciales ordinarias (las lineales de segundo orden, Frobenius y las funciones de Bessel, la transformada de Laplace) y Cálculo en varias variables (derivadas parciales, gradiente, divergencia y los teoremas de Green, Gauss y Stokes).</p>
     <p><b>Cómo está hecho.</b> Tres ecuaciones recorren el curso: la del calor en una barra, la de ondas en una cuerda y la de Laplace en una placa. Cada técnica se estrena en una de ellas y luego se lleva a las otras y a más dimensiones (membranas, cilindros, esferas). Los laboratorios dejan cambiar la condición inicial y de borde y mirar la solución moverse, sumar términos de una serie de Fourier o seguir una característica. Las prácticas usan Python con NumPy y SciPy para sumar series, resolver numéricamente y comparar con la solución exacta. Es parte del recorrido de Ecuaciones en Derivadas Parciales, Matemática IV, Matemáticas Generales IV y Métodos Matemáticos de la Física I.</p>
   </div>
@@ -54,39 +54,39 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
 <details class="stage" id="parte-1" open><summary><h2><span class="pn">Parte 1</span> Las ecuaciones y su origen</h2><span class="cuenta" data-etapa-cuenta="1"></span></summary>
   <div class="mods">
-    <div class="mod soon" data-id="que-es-una-edp"><span class="n">01</span><b>Qué es una ecuación en derivadas parciales</b><p>Orden, linealidad, superposición, tipos de condiciones de frontera y la clasificación en elípticas, parabólicas e hiperbólicas.</p></div>
-    <div class="mod soon" data-id="calor-y-laplace"><span class="n">02</span><b>Las ecuaciones del calor y de Laplace</b><p>La deducción de la ecuación del calor a partir de la conservación de la energía y el equilibrio que da la ecuación de Laplace.</p></div>
+    <a class="mod" data-id="que-es-una-edp" href="01-que-es-una-edp.html"><span class="n">01</span><b>Qué es una ecuación en derivadas parciales</b><p>Orden, linealidad, superposición, condiciones de frontera, problemas bien planteados, los tres tipos de ecuaciones de segundo orden y el método de características.</p></a>
+    <a class="mod" data-id="calor-y-laplace" href="02-calor-y-laplace.html"><span class="n">02</span><b>Las ecuaciones del calor y de Laplace</b><p>La deducción de la ecuación del calor a partir de la conservación de la energía y el equilibrio que da la ecuación de Laplace.</p></a>
   </div>
 </details>
 
 <details class="stage" id="parte-2" open><summary><h2><span class="pn">Parte 2</span> Fourier y la separación de variables</h2><span class="cuenta" data-etapa-cuenta="2"></span></summary>
   <div class="mods">
-    <div class="mod soon" data-id="separacion-de-variables"><span class="n">03</span><b>El método de separación de variables</b><p>Resolver la ecuación del calor en una barra con distintos bordes, y ver por qué aparecen senos, cosenos o ambos.</p></div>
-    <div class="mod soon" data-id="series-de-fourier"><span class="n">04</span><b>Series de Fourier y su convergencia</b><p>Coeficientes, extensiones par e impar, el teorema de convergencia demostrado y cuándo se puede derivar término a término.</p></div>
-    <div class="mod soon" data-id="laplace-en-el-plano"><span class="n">05</span><b>La ecuación de Laplace en el rectángulo y en el disco</b><p>Separación de variables en coordenadas cartesianas y polares, y la fórmula de Poisson.</p></div>
+    <a class="mod" data-id="separacion-de-variables" href="03-separacion-de-variables.html"><span class="n">03</span><b>El método de separación de variables</b><p>Soluciones producto y autovalores, series de senos, de cosenos y del anillo, superposición infinita, unicidad por energía y la ecuación de Schrödinger en una caja.</p></a>
+    <a class="mod" data-id="series-de-fourier" href="04-series-de-fourier.html"><span class="n">04</span><b>Series de Fourier y su convergencia</b><p>Coeficientes y ortogonalidad, extensiones par e impar, Bessel y Riemann-Lebesgue, el núcleo de Dirichlet, el teorema de convergencia, Gibbs y la derivación término a término.</p></a>
+    <a class="mod" data-id="laplace-en-el-plano" href="05-laplace-en-el-plano.html"><span class="n">05</span><b>La ecuación de Laplace en el rectángulo y en el disco</b><p>Separación de variables en coordenadas cartesianas y polares, y la fórmula de Poisson.</p></a>
   </div>
 </details>
 
 <details class="stage" id="parte-3" open><summary><h2><span class="pn">Parte 3</span> Ondas</h2><span class="cuenta" data-etapa-cuenta="3"></span></summary>
   <div class="mods">
-    <div class="mod soon" data-id="cuerda-vibrante"><span class="n">06</span><b>La ecuación de ondas y la cuerda vibrante</b><p>Deducir la ecuación de la cuerda, resolverla por separación de variables y escuchar sus modos normales.</p></div>
-    <div class="mod soon" data-id="dalembert-y-caracteristicas"><span class="n">07</span><b>La solución de D'Alembert y el método de características</b><p>Ondas que viajan hacia los dos lados, el dominio de dependencia y las reflexiones en un extremo.</p></div>
+    <a class="mod" data-id="cuerda-vibrante" href="06-cuerda-vibrante.html"><span class="n">06</span><b>La ecuación de ondas y la cuerda vibrante</b><p>Deducción de la ecuación de la cuerda, modos normales y armónicos, cuerda pulsada y golpeada, energía y unicidad, y la ecuación de ondas en dos dimensiones.</p></a>
+    <a class="mod" data-id="dalembert-y-caracteristicas" href="07-dalembert-y-caracteristicas.html"><span class="n">07</span><b>La solución de D'Alembert y el método de características</b><p>La solución general y la fórmula de D'Alembert, dominio de dependencia y velocidad finita, reflexiones en extremos fijos y libres, la cuerda finita por imágenes y la unicidad por estimaciones de energía.</p></a>
   </div>
 </details>
 
 <details class="stage" id="parte-4" open><summary><h2><span class="pn">Parte 4</span> Más dimensiones y autofunciones</h2><span class="cuenta" data-etapa-cuenta="4"></span></summary>
   <div class="mods">
-    <div class="mod soon" data-id="funciones-armonicas"><span class="n">08</span><b>Propiedades de las funciones armónicas</b><p>Las fórmulas de Green, el valor medio y el principio del máximo, con unicidad y estabilidad del problema de Dirichlet.</p></div>
-    <div class="mod soon" data-id="tres-o-mas-variables"><span class="n">09</span><b>Membranas, cilindros y coordenadas separables</b><p>Separar variables en dos y tres dimensiones espaciales: membranas rectangulares y circulares y el cilindro.</p></div>
-    <div class="mod soon" data-id="sturm-liouville"><span class="n">10</span><b>Condiciones de frontera, autofunciones y el problema de Sturm-Liouville</b><p>La teoría que explica por qué los senos, los Bessel y los Legendre son ortogonales y sirven como base.</p></div>
+    <a class="mod" data-id="funciones-armonicas" href="08-funciones-armonicas.html"><span class="n">08</span><b>Propiedades de las funciones armónicas</b><p>Las fórmulas de Green, el valor medio y el principio del máximo, con unicidad y estabilidad del problema de Dirichlet.</p></a>
+    <a class="mod" data-id="tres-o-mas-variables" href="09-tres-o-mas-variables.html"><span class="n">09</span><b>Membranas, cilindros y coordenadas separables</b><p>Separar variables en dos y tres dimensiones espaciales: membranas rectangulares y circulares, el cilindro, la esfera y los sistemas de coordenadas en que el método funciona.</p></a>
+    <a class="mod" data-id="sturm-liouville" href="10-sturm-liouville.html"><span class="n">10</span><b>Condiciones de frontera, autofunciones y el problema de Sturm-Liouville</b><p>La forma de Sturm-Liouville, autovalores reales, ortogonalidad con peso, ceros de las autofunciones, desarrollos en serie, el cociente de Rayleigh, problemas singulares y degeneración.</p></a>
   </div>
 </details>
 
 <details class="stage" id="parte-5" open><summary><h2><span class="pn">Parte 5</span> Fuentes, Green y transformadas</h2><span class="cuenta" data-etapa-cuenta="5"></span></summary>
   <div class="mods">
-    <div class="mod soon" data-id="problemas-no-homogeneos"><span class="n">11</span><b>Problemas no homogéneos</b><p>Fuentes de calor y bordes que cambian con el tiempo, y el desarrollo en autofunciones.</p></div>
-    <div class="mod soon" data-id="funcion-de-green"><span class="n">12</span><b>La función de Green</b><p>La respuesta a una fuente puntual, y cómo con ella se resuelven todas las demás.</p></div>
-    <div class="mod soon" data-id="transformadas-integrales"><span class="n">13</span><b>Transformadas integrales y dominios infinitos</b><p>La transformada de Fourier para la barra infinita, el núcleo del calor y la transformada de Laplace en el tiempo.</p></div>
+    <a class="mod" data-id="problemas-no-homogeneos" href="11-problemas-no-homogeneos.html"><span class="n">11</span><b>Problemas no homogéneos</b><p>Fuentes de calor y bordes que cambian con el tiempo, y el desarrollo en autofunciones.</p></a>
+    <a class="mod" data-id="funcion-de-green" href="12-funcion-de-green.html"><span class="n">12</span><b>La función de Green</b><p>La respuesta a una fuente puntual, y cómo con ella se resuelven todas las demás.</p></a>
+    <a class="mod" data-id="transformadas-integrales" href="13-transformadas-integrales.html"><span class="n">13</span><b>Transformadas integrales y dominios infinitos</b><p>De la serie a la integral de Fourier, la transformada y sus propiedades, el núcleo del calor, la barra semiinfinita con Laplace, transformadas de senos y cosenos, soluciones débiles y síntesis del curso.</p></a>
   </div>
 </details>
 
